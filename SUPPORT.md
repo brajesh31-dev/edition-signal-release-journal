@@ -1,0 +1,2 @@
+# Support
+Provide exact route and revision, viewport/browser, selected endpoints/category, expected and observed counts/list order. Distinguish equal endpoints from category not matching. Confirm project base and versioned asset references after normal revalidation if runtime differs. Never send actual product secrets, newsletter info or requests to upgrade software. Local success does not verify live deployment.
