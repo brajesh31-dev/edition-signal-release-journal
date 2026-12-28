@@ -1,0 +1,2 @@
+# Contributing
+Propose substantive original visual or comparison improvements, cite provenance and exact behavior. Maintain fictional record data parity, interval and filter independence, stable row IDs, unique visible receipts and marker labels, content-hashed URLs and native controls. Regenerate site; run static, independent model, actual synthetic DOM, HTTP and existing Chrome fixtures. Do not insert actual product data, login or external APIs, borrowed Framer design/source/assets or fake verification.
