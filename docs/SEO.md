@@ -1,0 +1,2 @@
+# SEO
+The project base drives static links, exact canonicals and Open Graph identity, titles/descriptions and the sitemap. Nine canonical pages, custom404 noindex and robots points to sitemap. Four imaginary detail page notes remain readable without JS. No real SoftwareApplication/product structured data, actual release claims, corporate affiliation, accounts, offers, reviews, ratings, contact or newsletter metadata. Describe the fictional comparison accurately.
