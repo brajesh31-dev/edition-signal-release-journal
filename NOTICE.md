@@ -1,0 +1,2 @@
+# Provenance and scope
+Edition Signal Release Journal is independently authored fictional content, original code and original geometric proof artwork. The official public [Framer Changelog template listing](https://www.framer.com/marketplace/templates/changelog-website/) provides the broad chronological release-log concept only. No template was copied, downloaded or remixed; no source, layout, image, text, real product, account, API or release was used. All 14 sample changes describe imaginary editions and no actual software action. No license grant in this draft.
